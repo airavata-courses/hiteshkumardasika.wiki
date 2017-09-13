@@ -1,4 +1,5 @@
 # airavata-assignment1
+**To checkout the Assignment 1 Code, Please go to Assignment_1 branch.**
 The project contains three micro services written in Java,Python and Go respectively.
 <h2>Pre-requisite</h2>
 
