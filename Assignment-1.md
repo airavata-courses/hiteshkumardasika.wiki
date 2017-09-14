@@ -34,11 +34,11 @@ This microservice is in go language. It is located in microservice_three directo
 
  <code>cd microservice_three</code>
  
- <code>go get github.com/rs/cors</code>
+ <code>bash run_msthree.sh</code>
 
-<code>go build</code>
-
-execute the binary generated. <br/>
+<h1> API GATEWAY </h1><br/>
+<p>Go to api_gateway directory and execute the following command. <br/>
+<code> bash run_gateway.sh </code>
 
 
 <h1>Accessing the UI</h1>
@@ -47,5 +47,6 @@ Open INDEX.html. It has links to register and login. Register first and then it 
 
 Enter the username and password to login and now it is redirected to todo.html
 
-It has a textbox to enter the todo and store it in the server.
+It has a textbox to enter the todo and store it in the server.<br/>
+A textbox displays the text that is entered.
 
