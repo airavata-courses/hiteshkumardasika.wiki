@@ -47,6 +47,7 @@ Open INDEX.html. It has links to register and login. Register first and then it 
 
 Enter the username and password to login and now it is redirected to todo.html
 
-It has a textbox to enter the todo and store it in the server.<br/>
-A textbox displays the text that is entered.
+It has a textbox to enter the todo and store it in the server.<br/><br/>
+
+A textbox displays the text that is entered. You can delete an item from the todoList
 
