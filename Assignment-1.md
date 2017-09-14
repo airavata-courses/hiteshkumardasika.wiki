@@ -49,5 +49,7 @@ Enter the username and password to login and now it is redirected to todo.html
 
 It has a textbox to enter the todo and store it in the server.<br/><br/>
 
-A textbox displays the text that is entered. You can delete an item from the todoList
+A textbox displays the text that is entered. You can delete an item from the todoList.<br/>
+Select the id from the textbox containing the list items. The first number displayed is the item ID.<br/>
+Enter that id in the textbox and press the delete Item button. The item will be deleted
 
