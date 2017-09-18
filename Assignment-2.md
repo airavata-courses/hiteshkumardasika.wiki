@@ -20,14 +20,14 @@ Install Docker
  <code>cd microserviceone</code><br/>
  <code> bash run_msone.sh</code>
 
-<h2>Micro-service Two: Python</h2>
+<h1>Micro-service Two: Python</h1>
 
 This microservice is a flask-mysql application. It is located in microservice_two directory.<br/>
  <code>cd microservice_two</code><br/>
 
  <code> bash run_mstwo.sh</code>
 
-<h3>Micro-service Three: Go </h3>
+<h1>Micro-service Three: Go </h1>
 
 This microservice is in go language. It is located in microservice_three directory
 
