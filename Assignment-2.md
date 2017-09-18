@@ -17,13 +17,13 @@ Install Docker
 <h1> Micro-Service One: JAVA </h1>
 <br/>
 <p> Go to microservice_one directory. Execute the run_msone.sh using the command <br/>
- <code>cd microserviceone</code>
+ <code>cd microserviceone</code><br/>
  <code> bash run_msone.sh</code>
 
 <h2>Micro-service Two: Python</h2>
 
 This microservice is a flask-mysql application. It is located in microservice_two directory.<br/>
- <code>cd microservice_two</code>
+ <code>cd microservice_two</code><br/>
 
  <code> bash run_mstwo.sh</code>
 
@@ -31,8 +31,12 @@ This microservice is a flask-mysql application. It is located in microservice_tw
 
 This microservice is in go language. It is located in microservice_three directory
 
- <code>cd microservice_three</code>
+ <code>cd microservice_three</code><br/>
  <code> bash run_msthree.sh</code>
+
+<h1> API GATEWAY</h1>
+<code>cd api_gateway</code><br/>
+<code>bash run_gateway.sh</code><br/>
 <h1>Accessing the UI</h1>
 
 Open INDEX.html. It has links to register and login. Register first and then it is redirected to login.
