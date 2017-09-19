@@ -1,6 +1,8 @@
 # airavata-assignment2
 **To checkout the Assignment 2 Codebase, Please go to Assignment_2 branch.**<br/><br/>
 
+The project has a jenkinsfile in the master branch. Before using that file, jenkins needs to have a slave configured which should have java and docker installed in it<br/><br/>
+Steps which are not yet implemented is automate the launch of slave instances and proceeding through jenkins which is ideally a CI/CD<br/>
 The project contains three micro services written in Java,Python and Go respectively.
 <h2>Pre-requisite</h2>
 
