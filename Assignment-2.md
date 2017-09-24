@@ -1,4 +1,7 @@
 # airavata-assignment2
+
+![Description](https://github.com/airavata-courses/hiteshkumardasika/blob/Assignment_2/Assignment_2.png)<br/>
+
 **To checkout the Assignment 2 Codebase, Please go to Assignment_2 branch.**<br/><br/>
 
 The project has a jenkinsfile in the master branch. Before using that file, jenkins needs to have a slave configured which should have java and docker installed in it<br/><br/>
