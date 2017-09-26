@@ -1,3 +1,10 @@
 # Dockerizing Airavata PHP Gateway
 
-The task of the Assignment was to dockerize the Airavata PGA. Currently, all the installation is through ansible scripts
+### ISSUE: https://issues.apache.org/jira/browse/AIRAVATA-2526
+
+### PULL REQUESTS: https://github.com/apache/airavata/pull/122
+
+
+The task of the Assignment was to dockerize the Airavata PGA. Currently, all the installations are through ansible scripts.
+
+Right now, started writing the basic Dockerfile and was successful in writing the Dockerfile and building an image out of it. But configurations need to be changed to bring a working container.
