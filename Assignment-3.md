@@ -8,3 +8,7 @@
 The task of the Assignment was to dockerize the Airavata PGA. Currently, all the installations are through ansible scripts.
 
 Right now, started writing the basic Dockerfile and was successful in writing the Dockerfile and building an image out of it. But configurations need to be changed to bring a working container.
+
+Update on Oct 2nd
+
+Container started but still unable to integrate it with rest of the services. i.e. Gateway is unable to communicate with other services. Still working on it
