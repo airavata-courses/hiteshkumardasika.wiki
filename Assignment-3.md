@@ -11,4 +11,11 @@ Right now, started writing the basic Dockerfile and was successful in writing th
 
 **Update on Oct 2nd**
 
+Steps to test till now
+
+docker build -t test .
+
+docker run --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:ro -p 80:80 -d test
+
+
 Container started but still unable to integrate it with rest of the services. i.e. Gateway is unable to communicate with other services. Still working on it
