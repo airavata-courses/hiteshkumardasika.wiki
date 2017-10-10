@@ -58,6 +58,8 @@ docker build -t airavata-pga-docker <path to dockerfile>
 Remember that this Dockerfile looks for a file in scripts/ directory which is run.sh.
 
 To start a docker container, there are some options to be given.
+
+
 <code>
 docker run  -it --net=host --name=pga_cont --privileged -v <path to default.conf file>:/etc/httpd/conf.d/default.conf:rw -v <path to pga_config.php.j2>:/var/www/portals/gateway_id/app/config/pga_config.php:rw -v <path to pga-vhost.conf.j2>:/etc/httpd/conf.d/pga-gateway_id.conf:rw  airavata-pga-docker
 </code>
