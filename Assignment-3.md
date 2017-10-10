@@ -67,10 +67,11 @@ docker run  -it --net=host --name=pga_cont --privileged -v "path to default.conf
 
 
 
+<br/><br/>
+So, if there are any changes to the configuration file, they can be reflected in the container as well. PHP Configurations are automatically loaded.But apache server configurations needs a restart of apache server to reflect the configurations. 
 
-So, if there are any changes to the configuration file, they can be reflected in the container as well. PHP Configurations are automatically loaded.But apache server configurations needs a restart of apache server to reflect the configurations. This still needs to be fixed. But for now, docker exec can be used to restart after the configuration change.
-
-
+This still needs to be fixed. But for now, docker exec can be used to restart after the configuration change.
+<br/>
 <code>
 docker exec <container_name> apachectl -k graceful
 </code>
