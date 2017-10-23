@@ -4,7 +4,9 @@ Airavata repo already has many Dockerfiles to run services individually. There w
 
 # Status of the POC
 
-##Exploring Kubernetes
+## Exploring Kubernetes
+
+Kubernetes, as told above, is an Orchestration Layer for orchestrating containers. There are different open source APIs for Containers creations and most popular of them is Docker.
 
 
 
