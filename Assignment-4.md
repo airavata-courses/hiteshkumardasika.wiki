@@ -6,7 +6,11 @@ Airavata repo already has many Dockerfiles to run services individually. There w
 
 ## Exploring Kubernetes
 
-Kubernetes, as told above, is an Orchestration Layer for orchestrating containers. There are different open source APIs for Containers creations and most popular of them is Docker.
+Kubernetes, as told above, is an Orchestration Layer for orchestrating containers. There are different open source APIs for Containers creations and most popular of them is Docker.There are already some docker files which package airavata into docker containers.
+
+Airavata PGA Dockerfile: https://github.com/apache/airavata/pull/122
+
+Airavata Backend Components: https://github.com/apache/airavata/pull/67
 
 
 
