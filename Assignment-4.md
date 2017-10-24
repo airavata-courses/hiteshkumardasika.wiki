@@ -29,6 +29,10 @@ To manage and lease subnets for pods, Flanneld is used. It is an application whi
 
 In jetstream, there are options to create your own Private networks and also subnets inside those networks. This feature was leveraged.
 
+## Status right now
+
+Configuring private networks and allocating subnets was a trouble initially. Theoretical concepts were familiar, but when it came to implementation, it took a bit more time to understand and figure out who all the puzzles where put in place. It was also essential to get an understanding of each service like etcd, flanneld and kubectl and also understand the need of them. 
+
 
 
 
