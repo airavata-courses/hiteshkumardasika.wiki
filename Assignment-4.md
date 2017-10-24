@@ -33,7 +33,17 @@ In jetstream, there are options to create your own Private networks and also sub
 
 ## Status right now
 
-Configuring private networks and allocating subnets was a trouble initially. Theoretical concepts were familiar, but when it came to implementation, it took a bit more time to understand and figure out who all the puzzles where put in place. It was also essential to get an understanding of each service like etcd, flanneld and kubectl and also understand the need of them. 
+Configuring private networks and allocating subnets was a trouble initially. Theoretical concepts were familiar, but when it came to implementation, it took a bit more time to understand and figure out who all the puzzles where put in place. It was also essential to get an understanding of each service like etcd, flanneld and kubectl and also understand the need of them. Hence, right now i was able to configure kubernetes and setup the cluster. I am in process of starting a pod and understanding how to start a container through a Dockerfile which i already have.
+
+Kubectl is a kubernetes control utility that is similar to the docker cli utility and given an image starting a pod is not a big task. Hence continuing my existing task by starting all the Airavata components in different pods and seeing how everything works.
+
+
+## Kubernetes with Airavata - Will it Fit the Architecture?
+
+Airavata already has a very good distibuted architecture and also different applications are clearly separated.(Micro Service Architecture). Hence it would be a good fit for orchestration in general. Specifically the advantage we get with Kubernetes is that this orchestration framework at a pretty low level.By this I mean at the request-response level, irrespective of the Softwares or frameworks which are at the top.
+
+For example:
+Kubernetes can be configured to be run along with Apache Mesos and Mesos can take care of the resource management at a level above Kubernetes. But, kubernetes is configured to load balance Mesos itslef and hence it is a better distributed architecture. This approach can be debated but for now it seems logical.
 
 
 
