@@ -23,6 +23,8 @@ Kubernetes mainly has three components in them. One is kubernetes orchestration 
 
 Kubernetes needs a subnet to be given as input through etcd keystore. Whenever a new Pod is created under the master, IP Address is allocated from that subnet. This clears the problems when a pod is down. As a range is allocated, we can directly hit the gateway address and through another service called Flanneld, the request is routed.
 
+![](https://github.com/hiteshkumardasika/airavata/blob/master/test.png)
+
 Kubernetes has the concept called Pods. Pods are an abstraction over a group of containers. Each pod will have one service running. That service can be run in one containers or many depending on the request load. This detail is taken care by Kubernetes.
 
 To manage and lease subnets for pods, Flanneld is used. It is an application which takes the subnets that are allocated to Kubernetes from the etcd Keystore and leases subnets to the pods in Kubernetes.
