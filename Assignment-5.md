@@ -1,4 +1,9 @@
-## This directory Contains required files and instructions to replicate the Process of creating a Kubernetes Pod that runs Airavata PGA Containers
+## Progress till Now!!
+
+
+Checkout:
+
+
 
 The test cluster has two Nodes in it and by default one will be the Master and the other will be the Slave. There are many different ways to start a container in a pod. Some of them are pulling the image from docker official repository or having a private registry for your cluster and pulling it.
 
