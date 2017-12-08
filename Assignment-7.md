@@ -30,6 +30,12 @@ As you can clearly observe, these are steps which can be automated through ansib
 ## Kubernetes Configuration files
 
 After successful Kubernetes installation, there will be a config file in 
-`/etc/kubernetes/config` which needs to be changed which indicate the master node's ip adress etc..
+`/etc/kubernetes/config` which needs to be changed which indicate the master node's ip adress etc..File comments can tell the details of each line in the file.
+
+### ETCD Configuration on Master
+
+
+
+
 
 
