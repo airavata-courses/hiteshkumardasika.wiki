@@ -21,3 +21,15 @@ name=virt7-docker-common-release
 baseurl=http://cbs.centos.org/repos/virt7-docker-common-release/x86_64/os/
 gpgcheck=0`
 
+Next, run the following command on each of the instances to be launched
+
+`yum -y install --enablerepo=virt7-docker-common-release kubernetes etcd flannel`
+
+As you can clearly observe, these are steps which can be automated through ansible scripts. Hence they shouldn't be a hindrance to the use.
+
+## Kubernetes Configuration files
+
+After successful Kubernetes installation, there will be a config file in 
+`/etc/kubernetes/config` which needs to be changed which indicate the master node's ip adress etc..
+
+
