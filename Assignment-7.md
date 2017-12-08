@@ -34,6 +34,11 @@ After successful Kubernetes installation, there will be a config file in
 
 ### ETCD Configuration on Master
 
+ETCD is a key-value pair storage service for the complete cluster. It stores the details of the Cluster allocated subnet and the ip addresses that are allocated to the subnet.
+
+### Kubelet Configurations on the Master
+
+kubelet is the binary which does the kubernetes work. Hence on each instance, the kubelet can be configured as per the needs. Only main config that needs to be changed would be to include the host IP address if you donot want te hostname of the instance to be used.
 
 
 
