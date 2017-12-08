@@ -6,6 +6,18 @@ There are many ways in which Kubernetes can be set up.But I tried setting up it 
 
 ## Using Baremetal Cluster
 
-* Initially launch two Jetstream instances in a private network
+* Initially launch two Jetstream instances on a private network
 * Create a subnet that can be used by the services to allocate themselves an IP Address. Kubernetes allocates an IP address from the subnet lease that was provided to it
+* There are some installations that need to be made in each instance. This task can be automated.But, for now they are manual steps.
+
+### Installations on each instance
+
+As all of them are CENTOS based instances, we can create a repo in all of those instances and yum install through that repo and also other installations can be done easily
+
+`vim /etc/yum.repos.d/virt7-docker-common-release.repo
+ 
+[virt7-docker-common-release]
+name=virt7-docker-common-release
+baseurl=http://cbs.centos.org/repos/virt7-docker-common-release/x86_64/os/
+gpgcheck=0`
 
