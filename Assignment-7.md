@@ -14,9 +14,9 @@ There are many ways in which Kubernetes can be set up.But I tried setting up it 
 
 As all of them are CENTOS based instances, we can create a repo in all of those instances and yum install through that repo and also other installations can be done easily
 
-`vim /etc/yum.repos.d/virt7-docker-common-release.repo
- 
-[virt7-docker-common-release]
+`vim /etc/yum.repos.d/virt7-docker-common-release.repo`
+
+`[virt7-docker-common-release]
 name=virt7-docker-common-release
 baseurl=http://cbs.centos.org/repos/virt7-docker-common-release/x86_64/os/
 gpgcheck=0`
