@@ -40,6 +40,10 @@ ETCD is a key-value pair storage service for the complete cluster. It stores the
 
 kubelet is the binary which does the kubernetes work. Hence on each instance, the kubelet can be configured as per the needs. Only main config that needs to be changed would be to include the host IP address if you donot want te hostname of the instance to be used.
 
+### Configuring flanneld
+
+Flanneld is a service which controls the subnet. When a new instance is added, flanneld allocates an Ip from the subnet that is reserved. It refers to etcd to get the allocated subnet and leases out an IP address from it.
+
 
 
 
