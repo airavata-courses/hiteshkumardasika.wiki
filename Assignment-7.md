@@ -55,6 +55,11 @@ Now, configuration file of flanneld contains a line which tells the flanneld ser
 Enter the prefix that was created above in etcd case.
 
 
+Kubernetes cluster is ready to be used.
+
+
+
+
 
 
 
