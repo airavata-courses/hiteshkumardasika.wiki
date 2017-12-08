@@ -83,6 +83,24 @@ Create a directory to store the image data
 Next use the docker-compose yaml to start the registry
 
 
+## Starting all the Components
+
+To start deployments of each service, proceed to each directory and run the following command
+
+`kubectl create -f <####-deploy.yaml>`
+
+Every directory has this file to start the deployment of the Services.
+
+
+Next step is to make the services out of deployments
+
+`kubectl create -f <###-service>.yaml`
+
+
+
+This should setup airavata full application
+
+
 
 
 
