@@ -34,7 +34,11 @@ After successful Kubernetes installation, there will be a config file in
 
 ### ETCD Configuration on Master
 
-ETCD is a key-value pair storage service for the complete cluster. It stores the details of the Cluster allocated subnet and the ip addresses that are allocated to the subnet.
+ETCD is a key-value pair storage service for the complete cluster. It stores the details of the Cluster allocated subnet and the ip addresses that are allocated to the subnet. To add the subnet that is leased, execute the following command on master
+
+`etcdctl mkdir /kube-centos/network`
+
+`etcdctl mk /kube-centos/network/config "{ \"Network\": \"<subnet-address>\", \"SubnetLen\": 24, \"Backend\": { \"Type\": \"vxlan\" } }"`
 
 ### Kubelet Configurations on the Master
 
@@ -43,6 +47,14 @@ kubelet is the binary which does the kubernetes work. Hence on each instance, th
 ### Configuring flanneld
 
 Flanneld is a service which controls the subnet. When a new instance is added, flanneld allocates an Ip from the subnet that is reserved. It refers to etcd to get the allocated subnet and leases out an IP address from it.
+
+Now, configuration file of flanneld contains a line which tells the flanneld service to look for etcd subnet details. 
+
+`FLANNEL_ETCD_PREFIX="/kube-centos/network"`
+
+Enter the prefix that was created above in etcd case.
+
+
 
 
 
