@@ -9,6 +9,12 @@ Orchestration of Airavata Components with the help of Kubernetes on Private Clou
 
 * Orchestrate all the existing Components of Airavata
 
+## Why Kubernetes? --  Solution Method
+
+Kubernetes orchestration engine has become pretty popular for container orchestration environments. Its competitor is Apache Mesos and DCOS in the opensource world. DCOS gives a complete flexibility in managing clusters as the Operating system is built for that and Mesos performs more than Orchestration. But, Kubernetes is solely intended for orchestration and on top of it, other layers of a framework can be used as per the requirement. The aim here is to test out Kubernetes as solely an Orchestration Engine for Airavata, unlike Mesos-DCOS.
+
+
+
 
 
 
