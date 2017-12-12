@@ -2,7 +2,7 @@
 
 ## Assignment 4
 
-Containerizing Airavata PGA Components [AIravata PGA](https://github.com/airavata-courses/hiteshkumardasika/wiki/Assignment-3)
+Containerizing Airavata PGA Components [Airavata PGA](https://github.com/airavata-courses/hiteshkumardasika/wiki/Assignment-3)
 
 
 
