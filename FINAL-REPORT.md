@@ -130,8 +130,6 @@ Kubernetes is a reliable orchestration Engine that can be used to orchestrate co
 
 ## BOOK-KEEPING 
 
-## JIRA 
-
 [JIRA FOR ASSIGNMENT 3](https://issues.apache.org/jira/browse/AIRAVATA-2526)
 
 [JIRA For Later Assignments](https://issues.apache.org/jira/browse/AIRAVATA-2556)
