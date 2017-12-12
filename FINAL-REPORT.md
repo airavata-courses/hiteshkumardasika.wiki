@@ -1,8 +1,7 @@
 # FINAL REPORT - SCIENTIFIC GATEWAY ARCHITECTURES
 
 ## MAIN FOCUS - PROBLEM STATEMENT
-
-Orchestration of Airavata Components with the help of Kubernetes on Private Cloud([JetStream](https://jetstream-cloud.org/)). This requires the following to be done
+Bringing in Micro Service Architecture into the Airavata Framework. First thing is to containerize Airavata components.Then, Orchestration of Airavata Components with the help of Kubernetes on Private Cloud([JetStream](https://jetstream-cloud.org/)). This requires the following to be done
 * Containerization of Airavata Components. Focus was more on containerizing Airavata -PGA ([Assignment -3](https://github.com/airavata-courses/hiteshkumardasika/wiki/Assignment-3))
 
 * Understanding Kubernetes Orchestration Engine and how well it fits with the Airavata Architecture.
@@ -46,6 +45,7 @@ As you can clearly observe, these are steps which can be automated through ansib
 
 After successful Kubernetes installation, there will be a config file in 
 `/etc/kubernetes/config` which needs to be changed which indicate the master node's ip adress etc..File comments can tell the details of each line in the file.
+
 
 ### ETCD Configuration on Master
 
