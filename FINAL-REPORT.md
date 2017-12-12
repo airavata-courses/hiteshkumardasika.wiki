@@ -64,7 +64,8 @@ ETCD is a key-value pair storage service for the complete cluster. It stores the
 
 ### Kubelet Configurations on the Master
 
-kubelet is the binary which does the kubernetes work. Hence on each instance, the kubelet can be configured as per the needs. Only main config that needs to be changed would be to include the host IP address if you donot want te hostname of the instance to be used.
+kubelet is the binary which does the kubernetes work. Hence on each instance, the kubelet can be configured as per the needs. Only main config that needs to be changed would be to include the host IP address if you donot want the hostname of the instance to be used.
+
 
 ### Configuring flanneld
 
@@ -77,8 +78,11 @@ Now, configuration file of flanneld contains a line which tells the flanneld ser
 Enter the prefix that was created above in etcd case.
 
 
+
 Kubernetes cluster is ready to be used.
 
+
+### [Example Configuration in this Commit](https://github.com/apache/airavata/pull/138/commits/ef34e6cabd2af77b039cd020b3434890d5dea56a#diff-f68c4b36953242e20ad5d0188b28a577)
 
 ### Docker Private Registry Setup
 
@@ -110,6 +114,8 @@ Next use the docker-compose yaml to start the registry
 To start deployments of each service, proceed to each directory and run the following command
 
 `kubectl create -f <####-deploy.yaml>`
+
+![Example ](https://github.com/hiteshkumardasika/airavata/blob/ef34e6cabd2af77b039cd020b3434890d5dea56a/dev-tools/kubernetes/example_1.png)
 
 Every directory has this file to start the deployment of the Services.
 
