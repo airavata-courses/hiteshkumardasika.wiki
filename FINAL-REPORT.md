@@ -125,8 +125,20 @@ This should setup airavata full application
 
 ## Conclusion
 
-Airavata is a reliable orchestration Engine that can only be used to orchestrate components of Airavata. Kubernetes takes care of launching service components as per the resource usage and it is also fault tolerant.It can be used to orchestrate backend services conveniently.  
+Kubernetes is a reliable orchestration Engine that can be used to orchestrate components of Airavata. Kubernetes takes care of launching service components as per the resource usage and it is also fault tolerant.  
 
+
+## BOOK-KEEPING 
+
+## JIRA 
+
+[JIRA FOR ASSIGNMENT 3](https://issues.apache.org/jira/browse/AIRAVATA-2526)
+
+[JIRA For Later Assignments](https://issues.apache.org/jira/browse/AIRAVATA-2556)
+
+[DEV LIST DISCUSSION](http://mail-archives.apache.org/mod_mbox/airavata-dev/201709.mbox/browser)
+
+[PULL REQUEST](https://github.com/apache/airavata/pull/138)
 
 
 
