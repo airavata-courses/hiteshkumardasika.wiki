@@ -1,5 +1,11 @@
 # FINAL REPORT - SCIENTIFIC GATEWAY ARCHITECTURES
 
+## Assignment 4
+
+Containerizing Airavata PGA Components [AIravata PGA](https://github.com/airavata-courses/hiteshkumardasika/wiki/Assignment-3)
+
+
+
 ## MAIN FOCUS - PROBLEM STATEMENT
 Bringing in Micro Service Architecture into the Airavata Framework. First thing is to containerize Airavata components.Then, Orchestration of Airavata Components with the help of Kubernetes on Private Cloud([JetStream](https://jetstream-cloud.org/)). This requires the following to be done
 * Containerization of Airavata Components. Focus was more on containerizing Airavata -PGA ([Assignment -3](https://github.com/airavata-courses/hiteshkumardasika/wiki/Assignment-3))
